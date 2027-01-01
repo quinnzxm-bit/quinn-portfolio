@@ -1,20 +1,20 @@
 (() => {
   const languageButton = document.querySelector('#language');
   const strings = {
-    skip: '跳到正文', navWork: '精选项目', navExperience: '经历', navAbout: '关于', connect: '联系我 ↗',
+    skip: '跳到正文', navWork: '精选项目', navExperience: '经历', navAbout: '关于', connect: '联系我',
     eyebrow: '市场营销 · 人与协作 · 运营', heroTitle: '细节到位，想法才能真正被看见。',
     heroIntro: '我喜欢用社交媒体内容支持营销活动，也擅长协调项目与线下体验。目前正在寻找吉隆坡的学期内实习机会。',
-    marketing: '市场营销', people: '人事与运营', explore: '浏览精选项目 ↓', linkedin: '通过 LinkedIn 联系 ↗',
+    marketing: '市场营销', people: '人事与运营', explore: '浏览精选项目 ↓', linkedin: '通过 LinkedIn 联系',
     location: '马来西亚吉隆坡 · 寻找学期内实习', artLabel: '把想法落地', artSmall: '关于我的实践',
     shortVideos: '视频与社媒内容', artBottom: '保持好奇 · 重视落地',
-    metric1: '短视频剪辑', metric2: '社媒支持', metric3: '活动宣传', metric4: '项目协作',
+    metric1: '社媒内容', metric2: '活动支持', metric3: '活动宣传', metric4: '项目协作',
     workEyebrow: '精选项目', workTitle: '一些由我参与推进的事情。', workAside: '覆盖内容、社群与项目协作。',
     contentOps: '内容运营', contentTitle: '为信息流创作短视频内容。',
     contentDesc: '将直播片段剪辑成短视频、设计封面，并协助 TikTok 个人账号保持稳定更新。',
     tracking: '内容表现跟踪', readNotes: '查看项目说明',
     contentDetail: '为 TikTok 个人账号剪辑直播片段、设计封面，并协助整理内容。也会查看内容表现和受众反馈，支持后续更新。',
     growthLabel: '活动宣传案例', communityTag: '活动宣传案例',
-    communityTitle: '一场公开的活动宣传案例。',
+    communityTitle: 'MyPlayer × DripKL 跨年派对',
     communityDesc: 'MYPLAYER 公开推文介绍了 MyPlayer × DripKL 跨年派对，呈现音乐阵容、活动内容和票价。',
     presale: '预售 RM88', door: '现场 RM130',
     communityDetail: '公开推文案例：MyPlayer × DripKL 跨年派对，活动时间为 12 月 31 日晚 8 点。推文介绍 DJBronny 和 DJ2ace、Trap/Rage/Drill/Jersey Club/R&B 音乐、飞镖、Cup Toss、Beer Pong、泳池和烧烤，并列出票价：预售 RM88、现场 RM130。',
@@ -73,3 +73,6 @@
     });
   });
 })();
+
+
+The focused UI element is 1 AXWebArea raw.githubusercontent.com/quinnzxm-bit/quinn-portfolio/refs/heads/main/script.js
