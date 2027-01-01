@@ -2,14 +2,13 @@
 
 Live site: https://quinnzxm-bit.github.io/quinn-portfolio/
 
-A responsive, English-first bilingual portfolio site for marketing, social content, community events and operations. It uses local HTML, CSS and JavaScript only.
+An English-first bilingual portfolio for marketing, social content, community projects and people operations. The Kuala Lumpur Photo Walk case study is available at `photo-walk/`.
 
-## Update the site
-
-Replace `index.html`, `styles.css` or `script.js` in the repository's `main` branch. GitHub Pages will rebuild the site from the repository root.
+The site is static HTML, CSS and JavaScript. Publish the repository root with GitHub Pages.
 
 ## Sharing notes
 
 - Review dates and metrics before using this portfolio for applications.
-- Add only project images or materials you have permission to share; remove names and personal details from screenshots.
-- The live site links to LinkedIn and does not publish a phone number, email address or resume file.
+- Client photos use heart stickers to cover faces.
+- Personal payment QR codes are not included on the public site; payment details are shared after booking confirmation.
+- Only share images and materials that you have permission to publish.
