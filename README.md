@@ -1,21 +1,15 @@
 # Quinn Quan Portfolio
 
-A responsive, English-first bilingual portfolio website based on the supplied resume and project information. It uses local HTML, CSS and JavaScript only.
+Live site: https://quinnzxm-bit.github.io/quinn-portfolio/
 
-## Preview
+A responsive, English-first bilingual portfolio site for marketing, social content, community events and operations. It uses local HTML, CSS and JavaScript only.
 
-Open `index.html` in a browser. Use the language button for Chinese and English, or select Marketing / People & operations to change the focus statement.
+## Update the site
 
-## Publish with GitHub Pages
+Replace `index.html`, `styles.css` or `script.js` in the repository's `main` branch. GitHub Pages will rebuild the site from the repository root.
 
-1. Create a GitHub repository named `quinn-portfolio`.
-2. Upload `index.html`, `styles.css` and `script.js` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, then select `main` and `/(root)`.
-5. Save. GitHub will show the published address in the Pages section. A project site will usually use `https://YOUR-GITHUB-USERNAME.github.io/quinn-portfolio/`.
+## Sharing notes
 
-## Before publishing
-
-- Confirm the dates and metrics are accurate and current.
-- Add only project images or materials you have permission to share. Remove names and personal details from screenshots.
-- This version links to LinkedIn and does not publish a phone number, email address or resume file.
+- Review dates and metrics before using this portfolio for applications.
+- Add only project images or materials you have permission to share; remove names and personal details from screenshots.
+- The live site links to LinkedIn and does not publish a phone number, email address or resume file.
