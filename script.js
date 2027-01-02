@@ -23,6 +23,7 @@
     quickDesc: '参与校内商业竞赛中的校园点餐构想，协助了解学生需求并完善服务方案。',
     studentNeeds: '学生需求', valueProp: '价值主张', marketingPlan: '营销计划',
     quickDetail: '协助调研学生需求、梳理平台价值主张，并整理营销想法和项目任务。',
+    openQuick: '查看 QuickBite 项目网站 ↗',
     photoTag: '独立服务与营销', photoTitle: '从咨询、规划到交付，一手打造吉隆坡陪拍体验。',
     photoDesc: '独立经营吉隆坡城市陪拍服务，负责小红书与微信推广、客户沟通、行程与套餐规划、现场拍摄及成片返图。',
     photoViews: '内容浏览量', photoEngagement: '点赞与收藏', photoBookings: '付费预约',
